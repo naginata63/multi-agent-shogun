@@ -453,3 +453,9 @@ backups/queue/*.tar.gz
 !skills/trend-scene/SKILL.md
 !scripts/make_naginata_skin.py
 !scripts/render_skin_3d.py
+!skills/yokonaga-qc/
+!skills/yokonaga-qc/SKILL.md
+!skills/yokonaga-head-card/
+!skills/yokonaga-head-card/SKILL.md
+!skills/matome-monthly/
+!skills/matome-monthly/SKILL.md
