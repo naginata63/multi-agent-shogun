@@ -38,6 +38,7 @@ TARGETS=(
   "C13:$SCRIPT_DIR/logs/monthly_feedback_review.log"
   "C14:$SCRIPT_DIR/logs/skill_inventory.log"
   "C15:$SCRIPT_DIR/logs/chroma_mcp_health.log"
+  "C16:$SCRIPT_DIR/logs/comment_collect.log"
 )
 
 # パターン: 単語境界付き・大文字小文字無視。
